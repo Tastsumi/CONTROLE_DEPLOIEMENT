@@ -1,0 +1,17 @@
+# Ignorer les fichiers de configuration sensibles
+config.json
+.env
+*.key
+*.pem
+
+# Ignorer les fichiers temporaires et de build
+node_modules/
+dist/
+build/
+
+# Ignorer les fichiers système
+.DS_Store
+Thumbs.db
+
+# Ignorer les logs
+*.log
